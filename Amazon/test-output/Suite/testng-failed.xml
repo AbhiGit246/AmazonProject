@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Testing on Chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="projectNew.Amazon.TC4_VerifyEditProfileInfo">
+        <methods>
+          <include name="editProfileInfo"/>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC4_VerifyEditProfileInfo -->
+      <class name="projectNew.Amazon.TC11_CheckOut">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+          <include name="checkOut"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC11_CheckOut -->
+      <class name="projectNew.Amazon.TC12_SelectPayment">
+        <methods>
+          <include name="selectPayment"/>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC12_SelectPayment -->
+      <class name="projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart">
+        <methods>
+          <include name="updateProdctAndRemoveItem"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart -->
+      <class name="projectNew.Amazon.TC6_SearchUsingFilters">
+        <methods>
+          <include name="searchWithFilters"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC6_SearchUsingFilters -->
+    </classes>
+  </test> <!-- Testing on Chrome(failed) -->
+  <test thread-count="5" name="Testing on Firefox(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="projectNew.Amazon.TC4_VerifyEditProfileInfo">
+        <methods>
+          <include name="editProfileInfo"/>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC4_VerifyEditProfileInfo -->
+      <class name="projectNew.Amazon.TC11_CheckOut">
+        <methods>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+          <include name="checkOut"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC11_CheckOut -->
+      <class name="projectNew.Amazon.TC9_VerifyShoppingCart">
+        <methods>
+          <include name="verifyingProdsAddedInCart"/>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC9_VerifyShoppingCart -->
+      <class name="projectNew.Amazon.TC12_SelectPayment">
+        <methods>
+          <include name="selectPayment"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC12_SelectPayment -->
+      <class name="projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart">
+        <methods>
+          <include name="updateProdctAndRemoveItem"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart -->
+      <class name="projectNew.Amazon.TC8_VerifyProductsSorted">
+        <methods>
+          <include name="sorting"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC8_VerifyProductsSorted -->
+      <class name="projectNew.Amazon.TC6_SearchUsingFilters">
+        <methods>
+          <include name="searchWithFilters"/>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC6_SearchUsingFilters -->
+    </classes>
+  </test> <!-- Testing on Firefox(failed) -->
+  <test thread-count="5" name="Testing on Edge(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="projectNew.Amazon.TC4_VerifyEditProfileInfo">
+        <methods>
+          <include name="editProfileInfo"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC4_VerifyEditProfileInfo -->
+      <class name="projectNew.Amazon.TC11_CheckOut">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+          <include name="checkOut"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC11_CheckOut -->
+      <class name="projectNew.Amazon.TC12_SelectPayment">
+        <methods>
+          <include name="selectPayment"/>
+          <include name="launchBrowser"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC12_SelectPayment -->
+      <class name="projectNew.Amazon.TC6_SearchUsingFilters">
+        <methods>
+          <include name="searchWithFilters"/>
+          <include name="quit"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- projectNew.Amazon.TC6_SearchUsingFilters -->
+    </classes>
+  </test> <!-- Testing on Edge(failed) -->
+</suite> <!-- Failed suite [Suite] -->

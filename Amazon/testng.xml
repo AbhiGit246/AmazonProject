@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="Testing on Chrome">
+  <parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="projectNew.Amazon.TC1_Resgister" />
+			<class name="projectNew.Amazon.TC2_LoginWithValidCreds" />
+			<class name="projectNew.Amazon.TC3_LoginFailsWithInvalidCreds" />
+			<class name="projectNew.Amazon.TC4_VerifyEditProfileInfo" />
+			<class name="projectNew.Amazon.TC5_SearchinProductWIthName" />
+			<class name="projectNew.Amazon.TC6_SearchUsingFilters" />
+			<class name="projectNew.Amazon.TC7_ValidateProductDetails" />
+			<class name="projectNew.Amazon.TC8_VerifyProductsSorted" />
+			<class name="projectNew.Amazon.TC9_VerifyShoppingCart" />
+			<class name="projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart" />
+			<class name="projectNew.Amazon.TC11_CheckOut" />
+			<class name="projectNew.Amazon.TC12_SelectPayment" />
+			<class name="projectNew.Amazon.TC14_RatingOnLastPurchaseOrder" />
+		</classes>
+	</test> 
+	
+	<test thread-count="5" name="Testing on Firefox">
+  <parameter name="browser" value="firefox"></parameter>
+		<classes>
+			<class name="projectNew.Amazon.TC1_Resgister" />
+			<class name="projectNew.Amazon.TC2_LoginWithValidCreds" />
+			<class name="projectNew.Amazon.TC3_LoginFailsWithInvalidCreds" />
+			<class name="projectNew.Amazon.TC4_VerifyEditProfileInfo" />
+			<class name="projectNew.Amazon.TC5_SearchinProductWIthName" />
+			<class name="projectNew.Amazon.TC6_SearchUsingFilters" />
+			<class name="projectNew.Amazon.TC7_ValidateProductDetails" />
+			<class name="projectNew.Amazon.TC8_VerifyProductsSorted" />
+			<class name="projectNew.Amazon.TC9_VerifyShoppingCart" />
+			<class name="projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart" />
+			<class name="projectNew.Amazon.TC11_CheckOut" />
+			<class name="projectNew.Amazon.TC12_SelectPayment" />
+			<class name="projectNew.Amazon.TC14_RatingOnLastPurchaseOrder" />
+		</classes>
+	</test> 
+	
+	<test thread-count="5" name="Testing on Edge">
+  <parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="projectNew.Amazon.TC1_Resgister" />
+			<class name="projectNew.Amazon.TC2_LoginWithValidCreds" />
+			<class name="projectNew.Amazon.TC3_LoginFailsWithInvalidCreds" />
+			<class name="projectNew.Amazon.TC4_VerifyEditProfileInfo" />
+			<class name="projectNew.Amazon.TC5_SearchinProductWIthName" />
+			<class name="projectNew.Amazon.TC6_SearchUsingFilters" />
+			<class name="projectNew.Amazon.TC7_ValidateProductDetails" />
+			<class name="projectNew.Amazon.TC8_VerifyProductsSorted" />
+			<class name="projectNew.Amazon.TC9_VerifyShoppingCart" />
+			<class name="projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart" />
+			<class name="projectNew.Amazon.TC11_CheckOut" />
+			<class name="projectNew.Amazon.TC12_SelectPayment" />
+			<class name="projectNew.Amazon.TC14_RatingOnLastPurchaseOrder" />
+		</classes>
+	</test> 
+	
+	
+</suite> 

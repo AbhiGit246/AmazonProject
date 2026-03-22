@@ -1,0 +1,1377 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/13</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Mar 21 12:32:21 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (309 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='projectNew.Amazon.TC11_CheckOut.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC11_CheckOut</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1987375157", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1987375157'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC11_CheckOut@22fcf7ab</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC12_SelectPayment.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC12_SelectPayment</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace402009651", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace402009651'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC12_SelectPayment@2de23121</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC6_SearchUsingFilters.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC6_SearchUsingFilters</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace259564670", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace259564670'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC6_SearchUsingFilters@3d34d211</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC2_LoginWithValidCreds.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC2_LoginWithValidCreds</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace445918232", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace445918232'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC2_LoginWithValidCreds@2002fc1d</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC5_SearchinProductWIthName.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC5_SearchinProductWIthName</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace712974096", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace712974096'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC5_SearchinProductWIthName@ae13544</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC14_RatingOnLastPurchaseOrder.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC14_RatingOnLastPurchaseOrder</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1561063579", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1561063579'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC14_RatingOnLastPurchaseOrder@63475ace</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC8_VerifyProductsSorted.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC8_VerifyProductsSorted</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1990519794", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1990519794'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC8_VerifyProductsSorted@4009e306</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC9_VerifyShoppingCart.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC9_VerifyShoppingCart</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1528195520", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1528195520'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC9_VerifyShoppingCart@43c1b556</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC1_Resgister.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC1_Resgister</td>
+<td><div><pre>java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos;
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace173214986", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace173214986'><pre>java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos;
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC1_Resgister@62ddbd7e</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC4_VerifyEditProfileInfo.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC4_VerifyEditProfileInfo</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1963862935", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1963862935'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC4_VerifyEditProfileInfo@6f4a47c7</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1265900909", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1265900909'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart@587e5365</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC3_LoginFailsWithInvalidCreds.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC3_LoginFailsWithInvalidCreds</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1095088856", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1095088856'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC3_LoginFailsWithInvalidCreds@69453e37</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC7_ValidateProductDetails.launchBrowser()'><b>launchBrowser</b><br>Test class: projectNew.Amazon.TC7_ValidateProductDetails</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1833789138", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1833789138'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC7_ValidateProductDetails@7dc0f706</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='projectNew.Amazon.TC4_VerifyEditProfileInfo.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC4_VerifyEditProfileInfo</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC4_VerifyEditProfileInfo@6f4a47c7</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC7_ValidateProductDetails.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC7_ValidateProductDetails</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC7_ValidateProductDetails@7dc0f706</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart@587e5365</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC12_SelectPayment.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC12_SelectPayment</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC12_SelectPayment@2de23121</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC5_SearchinProductWIthName.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC5_SearchinProductWIthName</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC5_SearchinProductWIthName@ae13544</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC11_CheckOut.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC11_CheckOut</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC11_CheckOut@22fcf7ab</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC3_LoginFailsWithInvalidCreds.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC3_LoginFailsWithInvalidCreds</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC3_LoginFailsWithInvalidCreds@69453e37</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC9_VerifyShoppingCart.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC9_VerifyShoppingCart</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC9_VerifyShoppingCart@43c1b556</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC8_VerifyProductsSorted.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC8_VerifyProductsSorted</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC8_VerifyProductsSorted@4009e306</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC1_Resgister.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC1_Resgister</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC1_Resgister@62ddbd7e</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC6_SearchUsingFilters.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC6_SearchUsingFilters</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC6_SearchUsingFilters@3d34d211</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC14_RatingOnLastPurchaseOrder.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC14_RatingOnLastPurchaseOrder</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC14_RatingOnLastPurchaseOrder@63475ace</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC2_LoginWithValidCreds.quit()'><b>quit</b><br>Test class: projectNew.Amazon.TC2_LoginWithValidCreds</td>
+<td></td>
+<td>0</td>
+<td>projectNew.Amazon.TC2_LoginWithValidCreds@2002fc1d</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='projectNew.Amazon.TC3_LoginFailsWithInvalidCreds.verifyLoginWithInvalidCreds()'><b>verifyLoginWithInvalidCreds</b><br>Test class: projectNew.Amazon.TC3_LoginFailsWithInvalidCreds</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace42544488", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace42544488'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC3_LoginFailsWithInvalidCreds@69453e37</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC8_VerifyProductsSorted.sorting()'><b>sorting</b><br>Test class: projectNew.Amazon.TC8_VerifyProductsSorted</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1409160703", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1409160703'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC8_VerifyProductsSorted@4009e306</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC2_LoginWithValidCreds.loginWithValidCreds()'><b>loginWithValidCreds</b><br>Test class: projectNew.Amazon.TC2_LoginWithValidCreds</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace121167003", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace121167003'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC2_LoginWithValidCreds@2002fc1d</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC14_RatingOnLastPurchaseOrder.ratingsOnLastPurchase()'><b>ratingsOnLastPurchase</b><br>Test class: projectNew.Amazon.TC14_RatingOnLastPurchaseOrder</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace65586123", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace65586123'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC14_RatingOnLastPurchaseOrder@63475ace</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC11_CheckOut.checkOut()'><b>checkOut</b><br>Test class: projectNew.Amazon.TC11_CheckOut</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace389993238", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace389993238'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC11_CheckOut@22fcf7ab</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC9_VerifyShoppingCart.verifyingProdsAddedInCart()'><b>verifyingProdsAddedInCart</b><br>Test class: projectNew.Amazon.TC9_VerifyShoppingCart</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1855026648", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1855026648'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC9_VerifyShoppingCart@43c1b556</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart.updateProdctAndRemoveItem()'><b>updateProdctAndRemoveItem</b><br>Test class: projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace150138649", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace150138649'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC10_UpdateAndRemoveProductOnCart@587e5365</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC7_ValidateProductDetails.ensureProductDetail()'><b>ensureProductDetail</b><br>Test class: projectNew.Amazon.TC7_ValidateProductDetails</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace288958772", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace288958772'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC7_ValidateProductDetails@7dc0f706</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC1_Resgister.registerToAmazon()'><b>registerToAmazon</b><br>Test class: projectNew.Amazon.TC1_Resgister</td>
+<td><div><pre>java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos;
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1665197552", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1665197552'><pre>java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos;
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC1_Resgister@62ddbd7e</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC5_SearchinProductWIthName.testSearchProducts()'><b>testSearchProducts</b><br>Test class: projectNew.Amazon.TC5_SearchinProductWIthName</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace252480153", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace252480153'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC5_SearchinProductWIthName@ae13544</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC4_VerifyEditProfileInfo.editProfileInfo()'><b>editProfileInfo</b><br>Test class: projectNew.Amazon.TC4_VerifyEditProfileInfo</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace775445710", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace775445710'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC4_VerifyEditProfileInfo@6f4a47c7</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC12_SelectPayment.selectPayment()'><b>selectPayment</b><br>Test class: projectNew.Amazon.TC12_SelectPayment</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace658532887", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace658532887'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC12_SelectPayment@2de23121</td></tr>
+<tr>
+<td title='projectNew.Amazon.TC6_SearchUsingFilters.searchWithFilters()'><b>searchWithFilters</b><br>Test class: projectNew.Amazon.TC6_SearchUsingFilters</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1965445467", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1965445467'><pre>java.lang.NoClassDefFoundError: Could not initialize class org.openqa.selenium.chrome.ChromeDriver
+	at utility.BaseClass.launchBrowser(BaseClass.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoSuchMethodError: &apos;void org.openqa.selenium.internal.Debug.configureLogger()&apos; [in thread &quot;main&quot;]
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;clinit&gt;(RemoteWebDriver.java:118)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>projectNew.Amazon.TC6_SearchUsingFilters@3d34d211</td></tr>
+</table><p>
+</body>
+</html>
